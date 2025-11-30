@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+table, th {
+  border:1px solid black;
+}
+th{
+    padding: 10px;
+}
+fieldset {
+    border: 2px solid gray;
+    width: 180px;
+    
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+</style>
+<body>
+    <nav>
+        <center>
+            <table>
+                <tr>
+                    <th><a href="index.html"><img src="logo.png" alt="logo" width="150px" height="30px"></a></th>
+                    <th><a href="index.html">Home</a></th>
+                    <th><a href="about.html">About</a></th>
+                    <th><a href="gallery.html">Gallery</a></th>
+                    <th><a href="media.html">Media</a></th>
+                    <th><a href="contact.html">Contact</a></th>
+                    <th><a href="login.html">Login</a></th>
+                    <th><a href="register.html">Register</a></th>
+                </tr>
+            </table>
+        </center>
+    </nav>
+
+    <hr>
+
+    <center>
+        <h1>Login Page</h1>
+    </center> 
+    <hr>   
+
+    <center>
+        <h2>Please login to continue</h2>
+    </center>
+    <hr>
+    <form>
+        <fieldset>
+          <legend>Login</legend>
+          <br>
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" placeholder="Email" /><br /><br />
+
+          <label for="password">Password:</label><br />
+          <input type="password" id="password" placeholder="Password"/><br /><br />
+
+          <button type="submit">Login</button><br /><br />
+
+          <a href="register.html">Not a user?</a>
+          <br>
+          <br>
+        </fieldset>
+      </form>
+
+    <hr>
+    <center>
+        <footer>
+            Copyright &copy; 2025. All rights reserved
+        </footer>
+    </center>
+        
+</body>
+</html>

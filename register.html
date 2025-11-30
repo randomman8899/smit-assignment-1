@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+table, th {
+  border:1px solid black;
+}
+th{
+    padding: 10px;
+}
+fieldset {
+    border: 2px solid gray;
+    width: 200px;
+    
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+</style>
+<body>
+    <nav>
+        <center>
+            <table>
+                <tr>
+                    <th><a href="index.html"><img src="logo.png" alt="logo" width="150px" height="30px"></a></th>
+                    <th><a href="index.html">Home</a></th>
+                    <th><a href="about.html">About</a></th>
+                    <th><a href="gallery.html">Gallery</a></th>
+                    <th><a href="media.html">Media</a></th>
+                    <th><a href="contact.html">Contact</a></th>
+                    <th><a href="login.html">Login</a></th>
+                    <th><a href="register.html">Register</a></th>
+                </tr>
+            </table>
+        </center>
+    </nav>
+
+    <hr>
+
+    <center>
+        <h1>Register Page</h1>
+    </center> 
+    <hr>   
+
+    <center>
+        <h2>Please login to continue</h2>
+        <p>All fields are required</p>
+    </center>
+    <hr>
+    <form>
+        <fieldset>
+          <legend>Register</legend>
+          <br>
+          <label for="fullName">Full Name:</label><br />
+          <input type="text" id="fullName" placeholder="Full Name" /><br /><br />
+
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" placeholder="Email" /><br /><br />
+
+          <label for="password">Password:</label><br />
+          <input type="password" id="password" placeholder="Password"/><br /><br />
+
+          <label for="gender">Gender:</label><br />
+          <label for="male">Male:</label><input type="radio" id="male">
+          <label for="female">Female:</label><input type="radio" id="female"/> <br /><br />
+
+          <label for="Hobbiles">Hobbies:</label><br />
+          <label for="music">Music:</label><input type="checkbox" id="music">
+          <label for="art">Art:</label><input type="checkbox" id="art"/>
+          <label for="painting">Painting:</label><input type="checkbox" id="painting"/> <br /><br />
+
+          <label for="country">Country:</label><br />
+          <select name="country" id="country">
+            <option value="pakistan">Pakistan</option>
+            <option value="pakistan">Turkey</option>
+            <option value="pakistan">United Kingdom</option>
+          </select> <br /><br />
+
+          <label for="dob">DOB:</label><br />
+          <input type="date" id="dob"/><br /><br />
+
+          <label for="file">Upload your photo:</label><br />
+          <input type="file" id="file"/><br /><br />
+
+          <button type="submit">Register</button><br /><br />
+
+          <a href="login.html">Already a user?</a>
+          <br>
+          <br>
+        </fieldset>
+      </form>
+
+    <hr>
+    <center>
+        <footer>
+            Copyright &copy; 2025. All rights reserved
+        </footer>
+    </center>
+        
+</body>
+</html>
